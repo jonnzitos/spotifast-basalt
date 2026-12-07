@@ -112,6 +112,14 @@ Every variant sets all 17 supported colors, so nothing is inherited by surprise.
 
 Values must be `#RRGGBB` or `#RRGGBBAA` and the file must be UTF-8. Each file may be at most 64 KiB; a themes folder holds at most 128 JSON files and 512 entries total.
 
+Before opening a pull request, run the repository check:
+
+```sh
+python3 scripts/validate.py
+```
+
+It verifies JSON syntax, UTF-8, the `base` value, that all 17 colors are present, every color format, the file size limit, and the palettes-folder count. The same script runs in CI on every push and pull request.
+
 ## Compatibility
 
 - Custom palette files are supported by Spotifast 0.11.0 and later. Tested on 0.18.0 for Windows.
