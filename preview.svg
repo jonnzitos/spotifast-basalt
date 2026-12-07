@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="900" height="410" fill="#0E0E10"/>
+
+  <text x="40" y="66" fill="#F2F2F7" font-size="32" font-weight="700" letter-spacing="7">BASALT</text>
+  <text x="40" y="92" fill="#9A9A9F" font-size="13">Five quiet gray palettes for Spotifast</text>
+  <text x="860" y="92" fill="#6E6E73" font-size="11" text-anchor="end">window · panel · surface · accent</text>
+
+  <!-- Slate -->
+  <g>
+    <rect x="40" y="126" width="150" height="200" rx="10" fill="#1C1C1E"/>
+    <rect x="40" y="126" width="150" height="24" rx="10" fill="#18181A"/>
+    <rect x="40" y="138" width="150" height="12" fill="#18181A"/>
+    <rect x="40" y="302" width="150" height="24" rx="10" fill="#18181A"/>
+    <rect x="40" y="302" width="150" height="12" fill="#18181A"/>
+    <rect x="56" y="168" width="118" height="12" rx="3" fill="#2A2A2C"/>
+    <rect x="56" y="190" width="96" height="8" rx="3" fill="#2A2A2C"/>
+    <rect x="56" y="206" width="104" height="8" rx="3" fill="#2A2A2C"/>
+    <rect x="56" y="222" width="88" height="8" rx="3" fill="#2A2A2C"/>
+    <rect x="56" y="286" width="118" height="3" rx="1.5" fill="#2A2A2C"/>
+    <rect x="56" y="286" width="64" height="3" rx="1.5" fill="#F2F2F7"/>
+    <circle cx="160" cy="274" r="9" fill="#F2F2F7"/>
+    <path d="M157 269 L166 274 L157 279 Z" fill="#1C1C1E"/>
+    <text x="40" y="352" fill="#F2F2F7" font-size="13" font-weight="600">Basalt Slate</text>
+    <text x="40" y="368" fill="#8E8E93" font-size="10">#1C1C1E · #F2F2F7</text>
+  </g>
+
+  <!-- Umber -->
+  <g>
+    <rect x="206" y="126" width="150" height="200" rx="10" fill="#1E1B18"/>
+    <rect x="206" y="126" width="150" height="24" rx="10" fill="#191613"/>
+    <rect x="206" y="138" width="150" height="12" fill="#191613"/>
+    <rect x="206" y="302" width="150" height="24" rx="10" fill="#191613"/>
+    <rect x="206" y="302" width="150" height="12" fill="#191613"/>
+    <rect x="222" y="168" width="118" height="12" rx="3" fill="#2C2723"/>
+    <rect x="222" y="190" width="96" height="8" rx="3" fill="#2C2723"/>
+    <rect x="222" y="206" width="104" height="8" rx="3" fill="#2C2723"/>
+    <rect x="222" y="222" width="88" height="8" rx="3" fill="#2C2723"/>
+    <rect x="222" y="286" width="118" height="3" rx="1.5" fill="#2C2723"/>
+    <rect x="222" y="286" width="64" height="3" rx="1.5" fill="#F5F0EB"/>
+    <circle cx="326" cy="274" r="9" fill="#F5F0EB"/>
+    <path d="M323 269 L332 274 L323 279 Z" fill="#1E1B18"/>
+    <text x="206" y="352" fill="#F2F2F7" font-size="13" font-weight="600">Basalt Umber</text>
+    <text x="206" y="368" fill="#8E8E93" font-size="10">#1E1B18 · #F5F0EB</text>
+  </g>
+
+  <!-- Glacier -->
+  <g>
+    <rect x="372" y="126" width="150" height="200" rx="10" fill="#1A1D21"/>
+    <rect x="372" y="126" width="150" height="24" rx="10" fill="#15181C"/>
+    <rect x="372" y="138" width="150" height="12" fill="#15181C"/>
+    <rect x="372" y="302" width="150" height="24" rx="10" fill="#15181C"/>
+    <rect x="372" y="302" width="150" height="12" fill="#15181C"/>
+    <rect x="388" y="168" width="118" height="12" rx="3" fill="#262A30"/>
+    <rect x="388" y="190" width="96" height="8" rx="3" fill="#262A30"/>
+    <rect x="388" y="206" width="104" height="8" rx="3" fill="#262A30"/>
+    <rect x="388" y="222" width="88" height="8" rx="3" fill="#262A30"/>
+    <rect x="388" y="286" width="118" height="3" rx="1.5" fill="#262A30"/>
+    <rect x="388" y="286" width="64" height="3" rx="1.5" fill="#EFF3F8"/>
+    <circle cx="492" cy="274" r="9" fill="#EFF3F8"/>
+    <path d="M489 269 L498 274 L489 279 Z" fill="#1A1D21"/>
+    <text x="372" y="352" fill="#F2F2F7" font-size="13" font-weight="600">Basalt Glacier</text>
+    <text x="372" y="368" fill="#8E8E93" font-size="10">#1A1D21 · #EFF3F8</text>
+  </g>
+
+  <!-- Onyx -->
+  <g>
+    <rect x="538" y="126" width="150" height="200" rx="10" fill="#151517"/>
+    <rect x="538" y="126" width="150" height="24" rx="10" fill="#101012"/>
+    <rect x="538" y="138" width="150" height="12" fill="#101012"/>
+    <rect x="538" y="302" width="150" height="24" rx="10" fill="#101012"/>
+    <rect x="538" y="302" width="150" height="12" fill="#101012"/>
+    <rect x="554" y="168" width="118" height="12" rx="3" fill="#232326"/>
+    <rect x="554" y="190" width="96" height="8" rx="3" fill="#232326"/>
+    <rect x="554" y="206" width="104" height="8" rx="3" fill="#232326"/>
+    <rect x="554" y="222" width="88" height="8" rx="3" fill="#232326"/>
+    <rect x="554" y="286" width="118" height="3" rx="1.5" fill="#232326"/>
+    <rect x="554" y="286" width="64" height="3" rx="1.5" fill="#F2F2F7"/>
+    <circle cx="658" cy="274" r="9" fill="#F2F2F7"/>
+    <path d="M655 269 L664 274 L655 279 Z" fill="#151517"/>
+    <text x="538" y="352" fill="#F2F2F7" font-size="13" font-weight="600">Basalt Onyx</text>
+    <text x="538" y="368" fill="#8E8E93" font-size="10">#151517 · #F2F2F7</text>
+  </g>
+
+  <!-- Porcelain -->
+  <g>
+    <rect x="704" y="126" width="150" height="200" rx="10" fill="#26262A"/>
+    <rect x="704" y="126" width="150" height="24" rx="10" fill="#202023"/>
+    <rect x="704" y="138" width="150" height="12" fill="#202023"/>
+    <rect x="704" y="302" width="150" height="24" rx="10" fill="#202023"/>
+    <rect x="704" y="302" width="150" height="12" fill="#202023"/>
+    <rect x="720" y="168" width="118" height="12" rx="3" fill="#34343A"/>
+    <rect x="720" y="190" width="96" height="8" rx="3" fill="#34343A"/>
+    <rect x="720" y="206" width="104" height="8" rx="3" fill="#34343A"/>
+    <rect x="720" y="222" width="88" height="8" rx="3" fill="#34343A"/>
+    <rect x="720" y="286" width="118" height="3" rx="1.5" fill="#34343A"/>
+    <rect x="720" y="286" width="64" height="3" rx="1.5" fill="#F2F2F7"/>
+    <circle cx="824" cy="274" r="9" fill="#F2F2F7"/>
+    <path d="M821 269 L830 274 L821 279 Z" fill="#26262A"/>
+    <text x="704" y="352" fill="#F2F2F7" font-size="13" font-weight="600">Basalt Porcelain</text>
+    <text x="704" y="368" fill="#8E8E93" font-size="10">#26262A · #F2F2F7</text>
+  </g>
+
+  <text x="40" y="396" fill="#6E6E73" font-size="10">Dark base · fixed colors · progress and active states use the palette accent</text>
+</svg>
